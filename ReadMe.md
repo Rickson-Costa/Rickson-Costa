@@ -140,4 +140,5 @@ Projetos internos/privados (não open-source) — a referência prática por tr�
   <img src="https://visitor-badge.laobi.icu/badge?page_id=Rickson-Costa.Rickson-Costa&left_color=%230d1117&right_color=%2341b883&title=Visualiza%C3%A7%C3%B5es" alt="visitor count"/>
 </p>
 
+[![@Rickson-Costa's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=Rickson-Costa&theme=1)](https://git-wrapped.com/2026/Rickson-Costa)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
