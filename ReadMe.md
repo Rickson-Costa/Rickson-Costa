@@ -22,19 +22,6 @@
 
 ---
 
-[![@Rickson-Costa's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=Rickson-Costa&theme=1)](https://git-wrapped.com/2026/Rickson-Costa)
-<p align="center">
-  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rickson-Costa/Rickson-Costa/main/assets/profile-details-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rickson-Costa/Rickson-Costa/main/assets/profile-details-light.svg">
-      <img src="https://raw.githubusercontent.com/Rickson-Costa/Rickson-Costa/main/assets/profile-details-dark.svg"/>
-    </picture>
-  </a>
-</p>
-
----
-
 ### 🚀 Linguagens
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML) [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS) [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org) [![Shell](https://img.shields.io/badge/Shell_Script-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
